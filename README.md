@@ -73,7 +73,7 @@ For vulnerabilities, follow the [security policy](https://github.com/zanotra/log
 
 ---
 
-[Apache-2.0](LICENSE). Copyright 2026 Sebastian Zanotto.
+[GPL-3.0-or-later](LICENSE), with permissions for Rockwell Automation's SDKs and for programs that use the Python API. Copyright 2026 Sebastian Zanotto.
 
 Logicly is an independent project, not affiliated with or endorsed by Rockwell Automation.
 Studio 5000 and FactoryTalk Logix Echo are trademarks of Rockwell Automation, Inc.
